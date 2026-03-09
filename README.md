@@ -1,100 +1,92 @@
-<!-- GitHub Readme -->
+# Syed Sahaf
 
-# Hi there, I'm Sahaf! 👋
+BSc Computer Science, First Class Honours — Goldsmiths, University of London.
 
-Welcome to my GitHub profile! I'm a third-year computer science student at Goldsmiths, University of London. I'm intrested in artificial intelligence, machine learning, data mining, and digital humanities. I’m currently working on a project that combines my passion for history and technology.
+During my degree I worked on several full-stack web projects, used real datasets, and learned a lot about machine learning. 
+
+I'm interested in machine learning, data mining, and digital humanities.
 
 ---
 
 ## Projects
-### [Interactive Timelines in the Digital Humanities (Current)](https://github.com/sahas036211/Interactive-Timelines-in-the-Digital-Humanities)
+
+### [Interactive Timelines in the Digital Humanities](https://github.com/sahas036211/Interactive-Timelines-in-the-Digital-Humanities)
 A full-stack web app for creating, editing, and publishing historical timelines by extracting event data directly from Wikipedia.
 
-**Features:**
-- Wikipedia scraping pipeline with Axios and Cheerio.js.
-- Full CRUD support for timelines and events via RESTful API.
-- Structured data management with MySQL.
-- Timeline visualisation using TimelineJS3.
-- Real-time editing and publishing features.
-- Responsive UI built with React and Tailwind CSS.
+- Scraping pipeline built with Axios and Cheerio.js to extract structured data from Wikipedia articles
+- Full CRUD support for timelines and events via a RESTful Node.js/Express API
+- MySQL database with a normalised schema for flexible querying and sorting
+- Timeline rendering with TimelineJS3 and real-time editing and publishing in the UI
+- Responsive frontend built with React and Tailwind CSS
 
-**Technologies:** React.js, Node.js, Express, MySQL, Cheerio.js, TimelineJS3, Tailwind CSS
+**Stack:** React.js · Node.js · Express · MySQL · Cheerio.js · TimelineJS3 · Tailwind CSS
 
 ---
 
-### [French Revolution Interactive Visualisation Tool](https://github.com/sahas036211/French-Revolution-Visulisation)
-An interactive tool to explore the events, locations, and relationships of the French Revolution.
+### [French Revolution Interactive Visualisation](https://github.com/sahas036211/French-Revolution-Visulisation)
+An interactive tool for exploring the events, locations, and relationships of the French Revolution.
 
-**Features:**
-- Interactive timeline using TimelineJS3.
-- Backend powered by Node.js and Express.
-- Static and dynamic data handling with JSON and SPARQL.
-- Responsive design for all devices.
+- Chronological timeline built with TimelineJS3, with zoom and event detail views
+- Node.js and Express backend serving both static and dynamically queried data
+- Data handled via JSON and SPARQL for richer linked historical content
+- Fully responsive across all screen sizes
 
-**Technologies:** React.js, Node.js, Express, TimelineJS3, CSS
+**Stack:** React.js · Node.js · Express · TimelineJS3 · CSS
 
 ---
 
 ### [Rhythm & Karaoke Game](https://github.com/sahas036211/p5-Karaoke-and-Rhythm-Game)
-A music-based game featuring rhythm gameplay, karaoke, and audio visualisations.
+A browser-based proof of concept with three modes: a rhythm game, a karaoke game, and a music player with visualisers. Built in collaboration with [@sahas036211](https://github.com/sahas036211).
 
-**Features:**
-- GUI and audio processing with p5.js.
-- Real-time pitch detection using ml5.js.
-- Score calculation and visual feedback.
+- **Rhythm game:** procedurally generated notes synced to the song's tempo, keyboard controls, accuracy-based scoring, difficulty settings, and 3D graphics
+- **Karaoke game:** real-time pitch detection via a pre-trained ml5.js model, pitch accuracy scoring, synced lyrics display, and a webcam overlay mode
+- **Music player:** 2D and 3D audio visualisers, full playback controls (play/pause, skip, speed, loop), volume bar, and a seekable progress bar
 
-**Technologies:** JavaScript, p5.js.
+**Stack:** JavaScript · p5.js · ml5.js
 
 ---
 
 ### [FoodRate Application](https://github.com/sahas036211/foodRating/tree/original-no-hardcord)
 A web platform for sharing, discovering, and rating food posts.
 
-**Features:**
-- Full-stack app with Node.js, Express.js, and MySQL.
-- Secure authentication and data management.
-- Integration with TheMealDB API.
+- Secure authentication with bcrypt, session management, and SQL injection prevention
+- TheMealDB API integration for recipe suggestions
+- Image uploads optimised with Sharp-Multer
+- Tag and rating filters tested iteratively with real users
 
-**Technologies:** Node.js, Express.js, MySQL, EJS, Sharp-Multer.
-
----
-
-### [Simple Calculator](https://github.com/sahas036211/SimpleCalculator)
-A Java-based calculator with a GUI.
-
-**Features:**
-- Swing-based interface for advanced arithmetic operations.
-- Modular and maintainable design.
-
-**Technologies:** Java, Swing.
-
----
-
-### [Hangman Game](https://github.com/sahas036211/Hangman)
-A GUI-based implementation of the classic Hangman game.
-
-**Features:**
-- Swing GUI, multithreading, and scoring system.
-- Word list from external file.
-
-**Technologies:** Java, Swing.
+**Stack:** Node.js · Express.js · MySQL · EJS · Sharp-Multer
 
 ---
 
 ### [Room Booking App](https://github.com/jbrun001/roombooking)
-A scalable application for scheduling and managing room bookings.
+A scalable full-stack app for scheduling and managing room bookings, built as part of a team using Agile methodology.
 
-**Features:**
-- Full-stack development with Node.js, Express, and MySQL.
-- Secure login with two-factor authentication.
+- Room search by date, time, and capacity with a clean booking interface
+- Secure login with two-factor authentication
+- Optimised SQL queries and AJAX-driven updates for fast performance
+- Two delivery iterations with GitHub version control and peer code reviews
 
-**Technologies:** Node.js, Express.js, MySQL.
-
-## Social Links
-
-- [GitHub](https://github.com/sahas036211)
-- [LinkedIn](https://www.linkedin.com/in/syed-sahaf/)
+**Stack:** Node.js · Express.js · MySQL
 
 ---
 
-Thank you for visiting my profile! Feel free to explore my projects or connect with me on LinkedIn.
+### [Simple Calculator](https://github.com/sahas036211/SimpleCalculator)
+A Java desktop calculator with a Swing GUI and support for complex arithmetic expressions.
+
+- Stack-based expression parser handles nested brackets and operator precedence
+- Scrollable real-time calculation history
+- Handles division by zero, malformed input, and invalid expressions gracefully
+
+**Stack:** Java · Swing
+
+---
+
+### [Hangman Game](https://github.com/sahas036211/Hangman)
+A GUI-based Java implementation of Hangman with multithreading and a scoring system.
+
+- Swing interface with a progressive graphical display updated on each wrong guess
+- Background threads handle timers and UI updates without blocking the main thread
+- Word list loaded from an external file at runtime
+- Score tracked across multiple rounds
+
+**Stack:** Java · Swing
